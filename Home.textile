@@ -1,0 +1,10 @@
+将include文件夹添加到你的工程中，然后包含#include W_HTTP.h即可。
+例如：访问百度
+
+`W_HTTP http;`
+`std::string recvData;`
+`http.url("http://www.baidu.com").run(recvData);`
+`printf("%s", recvData.c_str());`
+更多示例请看demo。
+
+注：异步访问时，请自行确保W_HTTP实例对象的生命周期。在回调结束前要一直存在。
